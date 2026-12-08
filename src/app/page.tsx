@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { TitlePlaque } from "@/components/TitlePlaque";
 import { CardArt } from "@/components/CardArt";
 import { DecklistCard } from "@/components/DecklistCard";
 import { EmptyState } from "@/components/EmptyState";
@@ -21,9 +22,7 @@ export default async function HomePage() {
   return (
     <div className="space-y-14">
       <section aria-labelledby="titulo-liga" className="card-frame mx-auto max-w-4xl p-3 sm:p-4">
-        <div className="title-bar">
-          <h1 id="titulo-liga" className="card-title text-2xl sm:text-4xl">{siteConfig.name}</h1>
-        </div>
+        <TitlePlaque id="titulo-liga" eyebrow="Premodern · Sevilla">{siteConfig.name}</TitlePlaque>
         <div className="art-window mt-3 h-40 sm:h-56"><CardArt /></div>
         <p className="type-line mt-3">
           <span>Competición local — Premodern</span>
