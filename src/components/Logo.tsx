@@ -11,7 +11,7 @@ export function Logo() {
         <circle cx="16" cy="16" r="2.6" fill="#cf9358" />
       </svg>
       <span className="flex flex-col">
-        <span className="card-title text-lg group-hover:text-accent">Liga Sevillana</span>
+        <span className="card-title whitespace-nowrap text-lg group-hover:text-accent">Liga Sevillana</span>
         <span className="mt-1 text-[0.62rem] font-semibold uppercase tracking-[0.3em] text-accent">de Premodern</span>
       </span>
     </Link>
