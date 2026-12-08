@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { Ornament } from "./Ornament";
 import { legalNav, mainNav, siteConfig } from "@/lib/site";
 
 export function SiteFooter() {
   const { contact } = siteConfig;
   return (
-    <footer className="mt-16 border-t border-border bg-surface">
+    <footer className="mt-16 bg-surface">
+      <Ornament className="mx-auto max-w-[1240px] px-4 pt-6 sm:px-6" />
       <div className="mx-auto grid max-w-[1240px] gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
         <div>
           <p className="font-serif text-lg">{siteConfig.name}</p>

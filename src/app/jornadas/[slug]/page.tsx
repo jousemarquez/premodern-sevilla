@@ -29,10 +29,10 @@ export default async function JornadaPage({ params }: Props) {
       <section aria-labelledby="resultados">
         <h2 id="resultados" className="mb-3 text-2xl">Resultados</h2>
         {standings.length > 0 ? (
-          <div className="overflow-x-auto rounded-lg border border-border">
+          <div className="card-frame overflow-x-auto p-1">
             <table className="w-full min-w-[420px] text-left text-sm">
               <caption className="sr-only">Resultados de la jornada</caption>
-              <thead className="bg-surface-raised text-xs uppercase tracking-wide text-muted">
+              <thead className="bg-background/60 text-xs uppercase tracking-wide text-accent">
                 <tr><th scope="col" className="px-4 py-3">Pos.</th><th scope="col" className="px-4 py-3">Jugador</th><th scope="col" className="px-4 py-3 text-right">V-E-D</th><th scope="col" className="px-4 py-3 text-right">Puntos</th></tr>
               </thead>
               <tbody>

@@ -5,10 +5,10 @@ export function StandingsTable({ rows, query }: { rows: StandingsData["rows"]; q
   const filtered = q ? rows.filter((r) => r.displayName.toLowerCase().includes(q)) : rows;
   if (filtered.length === 0) return <p className="text-sm text-muted">Ningún jugador coincide con la búsqueda.</p>;
   return (
-    <div className="overflow-x-auto rounded-lg border border-border">
+    <div className="card-frame overflow-x-auto p-1">
       <table className="w-full min-w-[480px] text-left text-sm">
         <caption className="sr-only">Clasificación acumulada</caption>
-        <thead className="bg-surface-raised text-xs uppercase tracking-wide text-muted">
+        <thead className="bg-background/60 text-xs uppercase tracking-wide text-accent">
           <tr>
             <th scope="col" className="px-4 py-3">Pos.</th>
             <th scope="col" className="px-4 py-3">Jugador</th>

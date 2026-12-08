@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CardArt } from "@/components/CardArt";
 import { DecklistCard } from "@/components/DecklistCard";
 import { EmptyState } from "@/components/EmptyState";
 import { NextEventCard } from "@/components/NextEventCard";
@@ -19,16 +20,25 @@ export default async function HomePage() {
 
   return (
     <div className="space-y-14">
-      <section className="rounded-xl border border-border bg-surface px-6 py-14 text-center sm:px-12">
-        <p className="text-xs font-semibold uppercase tracking-[0.35em] text-accent">Premodern · Sevilla</p>
-        <h1 className="mt-4 text-4xl sm:text-6xl">{siteConfig.name}</h1>
-        <p className="mx-auto mt-4 max-w-2xl text-lg text-muted">
-          La comunidad y competición local del formato Premodern de Magic: The Gathering en Sevilla.
-          {season ? ` Temporada activa: ${season.name}.` : ""}
+      <section aria-labelledby="titulo-liga" className="card-frame mx-auto max-w-4xl p-3 sm:p-4">
+        <div className="title-bar">
+          <h1 id="titulo-liga" className="card-title text-2xl sm:text-4xl">{siteConfig.name}</h1>
+        </div>
+        <div className="art-window mt-3 h-40 sm:h-56"><CardArt /></div>
+        <p className="type-line mt-3">
+          <span>Competición local — Premodern</span>
+          <span>Sevilla</span>
         </p>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <div className="rules-box mt-3 px-5 py-4">
+          <p className="text-base sm:text-lg">
+            La comunidad y competición local del formato Premodern de Magic: The Gathering en Sevilla.
+            {season ? ` Temporada activa: ${season.name}.` : ""}
+          </p>
+          <p className="flavor mt-3 border-t border-[#7b6a44]/50 pt-3 text-sm">«{siteConfig.tagline}»</p>
+        </div>
+        <div className="mt-4 flex flex-wrap justify-center gap-3">
           <Link href="/liga" className="rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:brightness-110">Ver la liga</Link>
-          <Link href="/bases" className="rounded-md border border-border px-5 py-3 font-semibold hover:border-accent hover:text-accent">Bases y normativa</Link>
+          <Link href="/bases" className="rounded-md border border-accent px-5 py-3 font-semibold text-accent hover:bg-accent hover:text-background">Bases y normativa</Link>
         </div>
       </section>
 
@@ -91,13 +101,15 @@ export default async function HomePage() {
         </section>
       </div>
 
-      <section aria-labelledby="que-es" className="rounded-xl border border-border bg-surface-raised/40 p-6">
-        <h2 id="que-es" className="text-2xl">¿Qué es Premodern?</h2>
-        <p className="mt-3 max-w-prose text-muted">
-          Premodern es un formato de Magic: The Gathering que permite cartas desde la 4.ª Edición (1995) hasta Scourge (2003), con el marco clásico de carta
-          antiguo. Consulta la lista de prohibiciones y las reglas vigentes antes de montar tu mazo.
-        </p>
-        <p className="mt-3 text-sm text-muted">Texto divulgativo provisional, pendiente de revisión por la organización.</p>
+      <section aria-labelledby="que-es" className="card-frame p-3">
+        <div className="title-bar"><h2 id="que-es" className="card-title text-xl">¿Qué es Premodern?</h2></div>
+        <div className="rules-box mt-3 px-5 py-4">
+          <p className="max-w-prose">
+            Premodern es un formato de Magic: The Gathering que permite cartas desde la 4.ª Edición (1995) hasta Scourge (2003), con el marco clásico de carta
+            antiguo. Consulta la lista de prohibiciones y las reglas vigentes antes de montar tu mazo.
+          </p>
+          <p className="flavor mt-3 text-sm">Texto divulgativo provisional, pendiente de revisión por la organización.</p>
+        </div>
       </section>
     </div>
   );
