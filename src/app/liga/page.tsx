@@ -39,7 +39,7 @@ export default async function LigaPage() {
             ? "El formulario de inscripción online todavía no está activo en esta versión. Consulta el contacto de la organización en el pie de página."
             : "El formulario de inscripción por jornada se activará cuando exista una jornada con inscripción abierta."}
           <span className="mt-3 block">
-            <button type="button" disabled className="cursor-not-allowed rounded-md border border-border px-4 py-2 text-muted opacity-70">Inscribirme (no disponible)</button>
+            <button type="button" disabled className="cursor-not-allowed rounded-md border border-[#7b6a44] px-4 py-2 text-[#4a4130] not-italic">Inscribirme (no disponible)</button>
           </span>
         </EmptyState>
       </section>
