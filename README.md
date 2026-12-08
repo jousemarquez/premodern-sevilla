@@ -72,8 +72,8 @@ Pendiente (necesita Supabase real o decisiones): aplicar migraciones con `supaba
 ## Siguiente fase
 Fase 4: login, roles y panel de administración (CRUD, importación CSV, publicación). Requiere Supabase Auth: se puede preparar en local con `supabase start` si hay Docker.
 
-## CI y despliegue (GitHub Actions)
-`.github/workflows/ci.yml` ejecuta lint, typecheck, tests y build en cada push y pull request.
-El job `deploy` publica en Vercel solo si existe la variable de repositorio `VERCEL_DEPLOY=true` y los secretos
-`VERCEL_TOKEN`, `VERCEL_ORG_ID` y `VERCEL_PROJECT_ID`. Las variables de entorno de la app (`NEXT_PUBLIC_*`, y `SUPABASE_SERVICE_ROLE_KEY` solo en servidor)
-se configuran en el proyecto de Vercel, nunca en el repositorio. Dominio pendiente de aprobación de la organización.
+## Despliegue
+Vercel despliega automáticamente cada push a `master` mediante su integración con GitHub (no se usa GitHub Actions).
+Las variables de entorno de la app (`NEXT_PUBLIC_*`, y `SUPABASE_SERVICE_ROLE_KEY` solo en servidor) se configuran en el proyecto de Vercel, nunca en el repositorio.
+Dominio actual: https://premodernsevilla.vercel.app (provisional; dominio definitivo pendiente de aprobación de la organización).
+Antes de subir cambios: `npm run lint && npm run typecheck && npm run test && npm run build`.
