@@ -1,0 +1,17 @@
+# Configuración mínima para el CLI de Supabase (desarrollo local con `supabase start`).
+# Aún no hay proyecto remoto enlazado: se trabaja solo en local.
+project_id = "premodern-sevilla"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+enable_signup = false
